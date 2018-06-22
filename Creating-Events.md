@@ -1,5 +1,5 @@
 
-# `me.zoweb.loginmsg.MessageDisplayer`
+# Creating events using `MessageDisplayer`
 
 This class is one of the main classes for use by LoginMSG. It contains all the logic for displaying messages and playing sounds to the user when an event happens.
 
