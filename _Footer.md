@@ -1,0 +1,1 @@
+Check out LoginMSG on Spigot: https://www.spigotmc.org/resources/loginmsg.25986/
